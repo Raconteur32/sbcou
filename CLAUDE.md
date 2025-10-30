@@ -349,6 +349,23 @@ These features are explicitly **out of scope** for the initial version:
 - Test error recovery
 - Performance testing with realistic data
 
+## Git Commit Guidelines
+
+**Commit Message Format:**
+- Write clear, concise commit messages describing the changes
+- Use imperative mood ("Add feature" not "Added feature")
+- **DO NOT include Claude Code attribution or co-authorship in commits**
+- Keep commits focused on a single logical change
+
+**Example:**
+```
+Add database schema with value deduplication
+
+- Implement INSERT OR IGNORE pattern for all value tables
+- Add UNIQUE constraints for automatic deduplication
+- Create recursive value resolution algorithm
+```
+
 ## Contributing Guidelines
 
 (For future contributors)
@@ -359,6 +376,7 @@ These features are explicitly **out of scope** for the initial version:
 4. **Document Decisions** - Update this file with rationale for technical choices
 5. **Maintain Separation** - Keep DATABASE, DEVUI, and MOD independent
 6. **Update Specifications** - If design changes, update spec files to match
+7. **Follow Git Commit Guidelines** - No AI tool attribution in commit messages
 
 ## Troubleshooting
 
